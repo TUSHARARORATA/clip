@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Clip: The Paperclip Helper",
+  "version": "0.1.0",
+  "description": "A paperclip helper that finds form fields and asks before it acts.",
+  "permissions": ["storage", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
